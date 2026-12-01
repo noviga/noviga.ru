@@ -56,8 +56,9 @@ There is no test suite or linter. Validation = `yarn build` (must pass, run befo
 ## Deployment & CI
 
 - `.github/workflows/publish.yml`:
-  - **push to `master`** → build and deploy to **GitHub Pages**
-  - **PRs targeting `master`** → build only (pages deploy preview is disabled)
+  - **push to `master`** → build and deploy to **GitHub Pages** (custom domain noviga.ru)
+  - **PRs targeting `master`** → build and deploy a preview to **Cloudflare Pages** at `https://pr-<N>.noviga.pages.dev` (link is added to the check's job summary; dependabot PRs are excluded)
+  - Cloudflare preview deploys require the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repo secrets; without them the preview step fails
 - CI uses Node 20
 - Dependabot opens daily grouped dependency updates for npm and GitHub Actions
 - PRs follow the template in `.github/PULL_REQUEST_TEMPLATE.md` (a bullet list of changes)
