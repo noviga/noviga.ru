@@ -1,32 +1,36 @@
-import {themes as prismThemes} from 'prism-react-renderer';
+import { themes as prismThemes } from "prism-react-renderer";
 
 export default {
-  title: 'Noviga',
-  tagline: 'Онлайн-школа нового поколения',
-  url: 'https://noviga.ru',
-  baseUrl: '/',
-  onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
-  favicon: 'img/favicon.ico',
-  organizationName: 'noviga',
-  projectName: 'noviga.ru',
+  title: "Noviga",
+  tagline: "Онлайн-школа нового поколения",
+  url: "https://noviga.ru",
+  baseUrl: "/",
+  onBrokenLinks: "throw",
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: "warn",
+    },
+  },
+  favicon: "img/favicon.ico",
+  organizationName: "noviga",
+  projectName: "noviga.ru",
 
   i18n: {
-    defaultLocale: 'ru',
-    locales: ['ru'],
+    defaultLocale: "ru",
+    locales: ["ru"],
   },
 
   presets: [
     [
-      'classic',
+      "classic",
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
-          sidebarPath: require.resolve('./sidebars.js'),
+          sidebarPath: require.resolve("./sidebars.js"),
         },
         blog: false,
         theme: {
-          customCss: require.resolve('./src/css/custom.css'),
+          customCss: require.resolve("./src/css/custom.css"),
         },
       }),
     ],
@@ -37,96 +41,96 @@ export default {
     ({
       navbar: {
         logo: {
-          alt: 'Noviga Logo',
-          src: 'img/logo.svg',
+          alt: "Noviga Logo",
+          src: "img/logo.svg",
           srcDark: "img/logo-inverted.svg",
         },
         items: [
           {
-            type: 'doc',
-            docId: 'school/about',
-            position: 'left',
-            label: 'О школе',
+            type: "doc",
+            docId: "school/about",
+            position: "left",
+            label: "О школе",
           },
           {
-            type: 'dropdown',
-            label: 'Курсы',
-            position: 'left',
+            type: "dropdown",
+            label: "Курсы",
+            position: "left",
             items: [
               {
-                type: 'doc',
-                docId: 'courses/speedreading',
-                label: 'Скорочтение',
+                type: "doc",
+                docId: "courses/speedreading",
+                label: "Скорочтение",
               },
             ],
           },
           {
-            type: 'doc',
-            docId: 'pricelist',
-            position: 'left',
-            label: 'Цены',
+            type: "doc",
+            docId: "pricelist",
+            position: "left",
+            label: "Цены",
           },
           {
-            type: 'doc',
-            docId: 'tutors',
-            position: 'right',
-            label: 'Преподавателям',
+            type: "doc",
+            docId: "tutors",
+            position: "right",
+            label: "Преподавателям",
           },
           {
-            href: 'https://app.noviga.com',
-            label: 'Личный кабинет',
-            position: 'right',
+            href: "https://app.noviga.com",
+            label: "Личный кабинет",
+            position: "right",
           },
         ],
       },
       footer: {
-        style: 'dark',
+        style: "dark",
         links: [
           {
-            title: 'Общее',
+            title: "Общее",
             items: [
               {
-                label: 'О школе',
-                to: '/docs/school/about',
+                label: "О школе",
+                to: "/docs/school/about",
               },
               {
-                label: 'Платформа',
-                to: '/docs/school/platform',
+                label: "Платформа",
+                to: "/docs/school/platform",
               },
               {
-                label: 'Цены',
-                to: '/docs/pricelist',
+                label: "Цены",
+                to: "/docs/pricelist",
               },
               {
-                label: 'Преподавателям',
-                to: '/docs/tutors',
+                label: "Преподавателям",
+                to: "/docs/tutors",
               },
             ],
           },
           {
-            title: 'Курсы',
+            title: "Курсы",
             items: [
               {
-                label: 'Скорочтение',
-                to: '/docs/courses/speedreading',
+                label: "Скорочтение",
+                to: "/docs/courses/speedreading",
               },
             ],
           },
           {
-            title: 'Сообщество',
+            title: "Сообщество",
             items: [
               {
-                label: 'GitHub',
-                href: 'https://github.com/noviga',
+                label: "GitHub",
+                href: "https://github.com/noviga",
               },
             ],
           },
           {
-            title: 'Поддержка',
+            title: "Поддержка",
             items: [
               {
-                label: 'support@noviga.ru',
-                href: 'mailto:support@noviga.ru',
+                label: "support@noviga.ru",
+                href: "mailto:support@noviga.ru",
               },
             ],
           },
